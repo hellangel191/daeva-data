@@ -1,7 +1,7 @@
 {
   "app": "daeva-chat",
   "version": 2,
-  "exported_at": "2026-11-26T04:26:22.019Z",
+  "exported_at": "2026-12-21T11:06:34.200Z",
   "id": "aion2",
   "game": {
     "id": "aion2",
@@ -14,9 +14,10 @@
   ],
   "updated_at": "2026-08-24T00:45:23",
   "counts": {
-    "builtin": 191,
-    "mine": 2,
-    "total": 193
+    "builtin": 193,
+    "mine": 57,
+    "total": 250,
+    "merged": 0
   },
   "categories": [
     {
@@ -114,6 +115,14 @@
         "en": "Abyss"
       },
       "icon": "ph-tag"
+    },
+    {
+      "id": "Hỏi xoáy đáp xoay",
+      "label": {
+        "vi": "Hỏi xoáy đáp xoay",
+        "en": "Hỏi xoáy đáp xoay"
+      },
+      "icon": "ph-tag"
     }
   ],
   "hidden": [],
@@ -154,15 +163,11 @@
     {
       "id": 125,
       "mine": false,
-      "cat": "Misc",
+      "cat": "Hỏi xoáy đáp xoay",
       "tags": [
         "quốc ca"
       ],
-      "tags_i18n": {
-        "en": [
-          "anthem"
-        ]
-      },
+      "tags_i18n": {},
       "count": 2,
       "text": {
         "en": "May the Korean people preserve the Korean way forever. (anthem lyric)",
@@ -173,15 +178,11 @@
     {
       "id": 124,
       "mine": false,
-      "cat": "Misc",
+      "cat": "Hỏi xoáy đáp xoay",
       "tags": [
         "quốc ca"
       ],
-      "tags_i18n": {
-        "en": [
-          "anthem"
-        ]
-      },
+      "tags_i18n": {},
       "count": 3,
       "text": {
         "en": "Splendid rivers and mountains for three thousand ri, covered with mugunghwa. (anthem lyric)",
@@ -192,15 +193,11 @@
     {
       "id": 123,
       "mine": false,
-      "cat": "Misc",
+      "cat": "Hỏi xoáy đáp xoay",
       "tags": [
         "quốc ca"
       ],
-      "tags_i18n": {
-        "en": [
-          "anthem"
-        ]
-      },
+      "tags_i18n": {},
       "count": 4,
       "text": {
         "en": "May God protect our nation; long live Korea. (anthem lyric)",
@@ -211,15 +208,11 @@
     {
       "id": 122,
       "mine": false,
-      "cat": "Misc",
+      "cat": "Hỏi xoáy đáp xoay",
       "tags": [
         "quốc ca"
       ],
-      "tags_i18n": {
-        "en": [
-          "anthem"
-        ]
-      },
+      "tags_i18n": {},
       "count": 10,
       "text": {
         "en": "Until the East Sea and Mount Baekdu dry up and wear away. (anthem lyric)",
@@ -893,10 +886,11 @@
     {
       "id": 76,
       "mine": false,
-      "cat": "Common",
+      "cat": "Raid",
       "tags": [
         "giao tiếp",
-        "raid / party"
+        "raid / party",
+        "thử lại"
       ],
       "tags_i18n": {},
       "count": 524,
@@ -2236,6 +2230,7 @@
       "cat": "Raid",
       "tags": [
         "giao tiếp",
+        "raid / party",
         "thử lại"
       ],
       "tags_i18n": {},
@@ -3144,37 +3139,922 @@
       }
     },
     {
-      "id": 1000000,
-      "mine": true,
+      "id": 1000072,
+      "mine": false,
       "cat": "Common",
-      "tag": "Thông dụng",
       "tags": [
         "giao tiếp",
         "gg",
         "afk"
       ],
-      "note": "baby",
+      "tags_i18n": {},
+      "count": 0,
       "text": {
         "ko": "애기 데리러 가야해성 ㅅㄱ영",
         "vi": "Mình phải đi đón bé rồi, mọi người làm tốt nha!",
         "en": "I have to go pick up the baby/little one, good job everyone!"
-      }
+      },
+      "note": "baby"
     },
     {
-      "id": 1000001,
-      "mine": true,
+      "id": 1000073,
+      "mine": false,
       "cat": "Common",
-      "tag": "Thông dụng",
       "tags": [
         "giao tiếp",
         "gg",
         "afk"
       ],
-      "note": "vk gank",
+      "tags_i18n": {},
+      "count": 0,
       "text": {
         "ko": "와이프크리..이판하고 가봐야할거같아요 ㅠㅠ",
         "vi": "Vợ gank rồi... chắc xong ván này mình phải đi thôi ㅠㅠ",
         "en": "Wife wipe... think I might have to leave after this run ㅠㅠ"
+      },
+      "note": "vk gank"
+    },
+    {
+      "id": 1000074,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tiền",
+        "50000 won"
+      ],
+      "note": "tên người xuất hiện trên tiền của Hàn",
+      "text": {
+        "ko": "₩50,000 — 오만 원: 신사임당",
+        "vi": "Tờ 50.000 won: Shin Saimdang",
+        "en": "50,000-won note: Shin Saimdang"
+      }
+    },
+    {
+      "id": 1000075,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tiền",
+        "50000 won"
+      ],
+      "note": "tên người xuất hiện trên tiền của Hàn",
+      "text": {
+        "ko": "₩10,000 — 만 원: 세종대왕",
+        "vi": "Tờ 10.000 won: Vua Sejong Đại đế",
+        "en": "10,000-won note: King Sejong the Great"
+      }
+    },
+    {
+      "id": 1000076,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tiền",
+        "5000 won"
+      ],
+      "note": "tên người xuất hiện trên tiền của Hàn",
+      "text": {
+        "ko": "₩5,000 — 오천 원: 율곡 이이",
+        "vi": "Tờ 5.000 won: Yulgok Yi I",
+        "en": "5,000-won note: Yulgok Yi I"
+      }
+    },
+    {
+      "id": 1000077,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tiền",
+        "1000 won"
+      ],
+      "note": "tên người xuất hiện trên tiền của Hàn",
+      "text": {
+        "ko": "₩1,000 — 천 원: 퇴계 이황",
+        "vi": "Tờ 1.000 won: Toegye Yi Hwang",
+        "en": "1,000-won note: Yi Hwang / Toegye"
+      }
+    },
+    {
+      "id": 1000078,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "món Hàn",
+        "mì"
+      ],
+      "note": "là dòng mì ăn liền vị cay tiêu biểu của Hàn Quốc do Nongshim ra mắt năm 1986",
+      "text": {
+        "ko": "신라면",
+        "vi": "Mì ăn liền vị cay",
+        "en": "Shin Ramyun"
+      }
+    },
+    {
+      "id": 1000079,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "đồ uống",
+        "bia"
+      ],
+      "note": "là thương hiệu nước giải khát có ga nổi tiếng toàn cầu, ra đời tại Mỹ năm 1886",
+      "text": {
+        "ko": "코카콜라",
+        "vi": "Nước ngọt",
+        "en": "Coca-Cola"
+      }
+    },
+    {
+      "id": 1000080,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "đồ uống",
+        "bia"
+      ],
+      "note": "là thương hiệu nước ngọt có ga vị chanh-cam quýt trong suốt lâu đời và biểu tượng nhất của Hàn Quốc do Lotte Chilsung Beverage sản xuất (ra mắt năm 1950)",
+      "text": {
+        "ko": "칠성사이다",
+        "vi": "Nước ngọt",
+        "en": "Chilsung Cider"
+      }
+    },
+    {
+      "id": 1000081,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "đồ uống",
+        "bia"
+      ],
+      "note": "là thương hiệu bia lager của Hàn Quốc do HiteJinro sản xuất (ra mắt năm 2019)",
+      "text": {
+        "ko": "테라",
+        "vi": "Bia",
+        "en": "Terra"
+      }
+    },
+    {
+      "id": 1000082,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "đồ uống",
+        "bia"
+      ],
+      "note": "là thương hiệu bia lager rất phổ biến của Hàn Quốc do Oriental Brewery (OB Beer) sản xuất (ra mắt năm 1994)",
+      "text": {
+        "ko": "카스",
+        "vi": "Bia",
+        "en": "Cass"
+      }
+    },
+    {
+      "id": 1000083,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "núi"
+      ],
+      "note": "là một trong những dãy núi và vườn quốc gia nổi tiếng nhất Hàn Quốc",
+      "text": {
+        "ko": "설악산",
+        "vi": "Tuyết Nhạc Sơn",
+        "en": "Seoraksan"
+      }
+    },
+    {
+      "id": 1000084,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "núi"
+      ],
+      "note": "là ngọn núi cao nhất Hàn Quốc (khoảng 1.947 m), là một núi lửa dạng khiên nằm ngay trung tâm đảo Jeju",
+      "text": {
+        "ko": "한라산",
+        "vi": "Hán La Sơn",
+        "en": "Hallasan"
+      }
+    },
+    {
+      "id": 1000085,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tỉnh / thành phố Hàn Quốc"
+      ],
+      "note": "là thủ đô và là thành phố đặc biệt (Teukbyeolsi) lớn nhất của Hàn Quốc",
+      "text": {
+        "ko": "서울",
+        "vi": "Thủ Nhĩ",
+        "en": "Seoul"
+      }
+    },
+    {
+      "id": 1000086,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tỉnh / thành phố Hàn Quốc"
+      ],
+      "note": "là thành phố trực thuộc trung ương (Gwangyeoksi) lớn thứ hai của Hàn Quốc, nằm ở cực đông nam bán đảo Triều Tiên, giáp Eo biển Triều Tiên / biển Đông Nam, Ulsan và tỉnh Gyeongsangnam-do.",
+      "text": {
+        "ko": "부산",
+        "vi": "Phủ Sơn",
+        "en": "Busan"
+      }
+    },
+    {
+      "id": 1000087,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tỉnh / thành phố Hàn Quốc"
+      ],
+      "note": "là một thành phố trực thuộc trung ương (Gwangyeoksi) nằm ở phía tây vùng thủ đô Seoul, Hàn Quốc",
+      "text": {
+        "ko": "인천",
+        "vi": "Nhân Xuyên",
+        "en": "Incheon"
+      }
+    },
+    {
+      "id": 1000088,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tỉnh / thành phố Hàn Quốc"
+      ],
+      "note": "là một thành phố trực thuộc trung ương (Gwangyeoksi) nằm ở vùng Đông Nam Hàn Quốc",
+      "text": {
+        "ko": "대구",
+        "vi": "Đại Khâu",
+        "en": "Daegu"
+      }
+    },
+    {
+      "id": 1000089,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tỉnh / thành phố Hàn Quốc"
+      ],
+      "note": "là một thành phố trực thuộc trung ương (Gwangyeoksi) nằm ở trung tâm miền Trung Hàn Quốc",
+      "text": {
+        "ko": "대전",
+        "vi": "Đại Điền",
+        "en": "Daejeon"
+      }
+    },
+    {
+      "id": 1000090,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tỉnh / thành phố Hàn Quốc"
+      ],
+      "note": "Thành phố trực thuộc trung ương Gwangju (광주광역시) ở vùng Tây Nam (nổi tiếng nhất) và Thành phố Gwangju thuộc Gyeonggi-do",
+      "text": {
+        "ko": "광주",
+        "vi": "Quang Châu",
+        "en": "Gwangju"
+      }
+    },
+    {
+      "id": 1000091,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tỉnh / thành phố Hàn Quốc"
+      ],
+      "note": "là một thành phố trực thuộc trung ương (Gwangyeoksi) nằm ở vùng đông nam Hàn Quốc, giáp biển Nhật Bản",
+      "text": {
+        "ko": "울산",
+        "vi": "Úy Sơn",
+        "en": "Ulsan"
+      }
+    },
+    {
+      "id": 1000092,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tỉnh / thành phố Hàn Quốc"
+      ],
+      "note": "là một thành phố tự quản đặc biệt (đơn vị hành chính cấp tỉnh trực thuộc trung ương, không thuộc Gyeonggi-do như các thành phố bạn vừa hỏi), nằm ở khu vực miền Trung Hàn Quốc",
+      "text": {
+        "ko": "세종",
+        "vi": "Thế Tông",
+        "en": "Sejong"
+      }
+    },
+    {
+      "id": 1000093,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tỉnh / thành phố Hàn Quốc"
+      ],
+      "note": "là thành phố thủ phủ (thành phố đặc biệt / Teukbyeolsi) của tỉnh Gyeonggi-do, nằm ở phía nam vùng thủ đô Seoul, Hàn Quốc",
+      "text": {
+        "ko": "수원",
+        "vi": "Thủy Nguyên",
+        "en": "Suwon"
+      }
+    },
+    {
+      "id": 1000094,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tỉnh / thành phố Hàn Quốc"
+      ],
+      "note": "là một thành phố thuộc tỉnh Gyeonggi-do, nằm ở phía đông nam vùng thủ đô Seoul, Hàn Quốc",
+      "text": {
+        "ko": "성남",
+        "vi": "Thành Nam",
+        "en": "Seongnam"
+      }
+    },
+    {
+      "id": 1000095,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tỉnh / thành phố Hàn Quốc"
+      ],
+      "note": "là một thành phố thuộc tỉnh Gyeonggi-do, nằm ở phía tây bắc vùng thủ đô Seoul, Hàn Quốc",
+      "text": {
+        "ko": "고양",
+        "vi": "Cao Dương",
+        "en": "Goyang"
+      }
+    },
+    {
+      "id": 1000096,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tỉnh / thành phố Hàn Quốc"
+      ],
+      "note": "là một thành phố thuộc tỉnh Gyeonggi-do, nằm ở phía nam vùng thủ đô Seoul, Hàn Quốc",
+      "text": {
+        "ko": "용인",
+        "vi": "Long Nhân",
+        "en": "Yongin"
+      }
+    },
+    {
+      "id": 1000097,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tỉnh / thành phố Hàn Quốc"
+      ],
+      "note": "là một thành phố thuộc tỉnh Gyeonggi-do, nằm ở phía tây vùng thủ đô Seoul, Hàn Quốc",
+      "text": {
+        "ko": "부천",
+        "vi": "Phú Xuyên",
+        "en": "Bucheon"
+      }
+    },
+    {
+      "id": 1000098,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tỉnh / thành phố Hàn Quốc"
+      ],
+      "note": "là một thành phố thuộc tỉnh Gyeonggi-do, nằm ở phía tây nam vùng thủ đô Seoul, Hàn Quốc",
+      "text": {
+        "ko": "안산",
+        "vi": "An Sơn",
+        "en": "Ansan"
+      }
+    },
+    {
+      "id": 1000099,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tỉnh / thành phố Hàn Quốc"
+      ],
+      "note": "là một thành phố thuộc tỉnh Gyeonggi-do, nằm ở phía tây nam vùng thủ đô Seoul, Hàn Quốc",
+      "text": {
+        "ko": "화성",
+        "vi": "Hoa Thành",
+        "en": "Hwaseong"
+      }
+    },
+    {
+      "id": 1000100,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tỉnh / thành phố Hàn Quốc"
+      ],
+      "note": "là một thành phố thuộc tỉnh Gyeonggi-do, nằm ở phía nam vùng thủ đô Seoul, Hàn Quốc",
+      "text": {
+        "ko": "안양",
+        "vi": "An Dưỡng",
+        "en": "Anyang"
+      }
+    },
+    {
+      "id": 1000101,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tỉnh / thành phố Hàn Quốc"
+      ],
+      "note": "là một thành phố thuộc tỉnh Gyeonggi-do, nằm ở phía đông bắc vùng thủ đô Seoul, Hàn Quốc",
+      "text": {
+        "ko": "남양주",
+        "vi": "Nam Dương Châu",
+        "en": "Namyangju"
+      }
+    },
+    {
+      "id": 1000102,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tỉnh / thành phố Hàn Quốc"
+      ],
+      "note": "là một thành phố thuộc tỉnh Gyeonggi-do, nằm ở cực nam vùng thủ đô Seoul, Hàn Quốc",
+      "text": {
+        "ko": "평택",
+        "vi": "Bình Trạch",
+        "en": "Pyeongtaek"
+      }
+    },
+    {
+      "id": 1000103,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tỉnh / thành phố Hàn Quốc"
+      ],
+      "note": "là một thành phố thuộc tỉnh Gyeonggi-do, nằm ở phía tây nam vùng thủ đô Seoul, Hàn Quốc",
+      "text": {
+        "ko": "시흥",
+        "vi": "Thủy Hưng",
+        "en": "Siheung"
+      }
+    },
+    {
+      "id": 1000104,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tỉnh / thành phố Hàn Quốc"
+      ],
+      "note": "là một thành phố thuộc tỉnh Gyeonggi-do, nằm ở phía bắc vùng thủ đô Seoul, Hàn Quốc",
+      "text": {
+        "ko": "의정부",
+        "vi": "Nghị Chính Phủ",
+        "en": "Uijeongbu"
+      }
+    },
+    {
+      "id": 1000105,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tỉnh / thành phố Hàn Quốc"
+      ],
+      "note": "là một thành phố thuộc tỉnh Gyeonggi-do, nằm ở phía tây bắc vùng thủ đô Seoul, Hàn Quốc",
+      "text": {
+        "ko": "파주",
+        "vi": "Ba Châu",
+        "en": "Paju"
+      }
+    },
+    {
+      "id": 1000106,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tỉnh / thành phố Hàn Quốc"
+      ],
+      "note": "là một thành phố thuộc tỉnh Gyeonggi-do, nằm ở phía tây bắc vùng thủ đô Seoul, Hàn Quốc",
+      "text": {
+        "ko": "김포",
+        "vi": "Kim Phổ",
+        "en": "Gimpo"
+      }
+    },
+    {
+      "id": 1000107,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "tỉnh / thành phố Hàn Quốc"
+      ],
+      "note": "là một thành phố thuộc tỉnh Gyeonggi-do, nằm ở phía tây nam vùng thủ đô Seoul, Hàn Quốc",
+      "text": {
+        "ko": "광명",
+        "vi": "Quang Minh",
+        "en": "Gwangmyeong"
+      }
+    },
+    {
+      "id": 1000108,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "snack Hàn",
+        "bánh"
+      ],
+      "note": "là dòng snack vị tôm chiên giòn cực kỳ nổi tiếng của Nongshim",
+      "text": {
+        "ko": "새우깡",
+        "vi": "Snack tôm Saeukkang",
+        "en": "Shrimp Crackers"
+      }
+    },
+    {
+      "id": 1000109,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "snack Hàn",
+        "bánh"
+      ],
+      "note": "là dòng khoai tây chiên lát mỏng ăn liền rất nổi tiếng của Orion",
+      "text": {
+        "ko": "포카칩",
+        "vi": "Khoai tây chiên Orion Pochachip",
+        "en": "Pochachip"
+      }
+    },
+    {
+      "id": 1000110,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "snack Hàn",
+        "bánh"
+      ],
+      "note": "bánh bông lan kẹp nhân marshmallow phủ sô cô la, nổi tiếng nhất là của Orion hoặc Lotte",
+      "text": {
+        "ko": "초코파",
+        "vi": "Bánh Choco-Pie",
+        "en": "Choco Pie"
+      }
+    },
+    {
+      "id": 1000111,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "snack Hàn",
+        "bánh"
+      ],
+      "note": "là bánh que phủ sô cô la nổi tiếng của Lotte",
+      "text": {
+        "ko": "빼빼로",
+        "vi": "Bánh que Pepero chocolate",
+        "en": "Pepero"
+      }
+    },
+    {
+      "id": 1000112,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "món Nhật",
+        "mì"
+      ],
+      "note": "là phiên bản mì mè cay kiểu Nhật biến tấu từ món dandanmian",
+      "text": {
+        "ko": "탄탄멘",
+        "vi": "Mì mè cay Tantanmen / Mì Tantanmen",
+        "en": "Tantanmen"
+      }
+    },
+    {
+      "id": 1000113,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "món Nhật",
+        "mì"
+      ],
+      "note": "là Ramen tương miso Nhật Bản — một trong 4 trường phái ramen cổ điển của Nhật",
+      "text": {
+        "ko": "미소 라멘",
+        "vi": "Ramen tương miso / Mì ramen vị miso Nhật",
+        "en": "Miso ramen"
+      }
+    },
+    {
+      "id": 1000114,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "món Nhật",
+        "mì"
+      ],
+      "note": "là Ramen nước tương Nhật Bản — một trong 4 trường phái ramen cổ điển của Nhật",
+      "text": {
+        "ko": "쇼유 라멘",
+        "vi": "Ramen nước tương / Mì ramen vị nước tương Nhật",
+        "en": "Shoyu ramen"
+      }
+    },
+    {
+      "id": 1000115,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "món Hàn",
+        "mì"
+      ],
+      "note": "là dòng mì trộn lạnh/cay ngọt ăn liền rất nổi tiếng của Paldo",
+      "text": {
+        "ko": "팔도비빔면",
+        "vi": "Mì trộn lạnh",
+        "en": "Paldo Bibimmyeon"
+      }
+    },
+    {
+      "id": 1000116,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "món Hàn",
+        "mì"
+      ],
+      "note": "là món canh/súp bò cay truyền thống rất nổi tiếng của Hàn Quốc",
+      "text": {
+        "ko": "육개장",
+        "vi": "Mì ly quốc dân",
+        "en": "Yukgaejang"
+      }
+    },
+    {
+      "id": 1000117,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "món Hàn",
+        "mì"
+      ],
+      "note": "là dòng mì ly/mì hộp ăn liền rất nổi tiếng của Paldo",
+      "text": {
+        "ko": "왕뚜껑",
+        "vi": "Mì tô nắp vua",
+        "en": "Wangttukkeong"
+      }
+    },
+    {
+      "id": 1000118,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "món Hàn",
+        "mì"
+      ],
+      "note": "là dòng mì nước ăn liền đầu tiên của Hàn Quốc",
+      "text": {
+        "ko": "삼양라면",
+        "vi": "Mì Samyang / Mì nước Samyang",
+        "en": "Samyang Ramen"
+      }
+    },
+    {
+      "id": 1000119,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "món Hàn",
+        "mì"
+      ],
+      "note": "là dòng mì nước ăn liền rất nổi tiếng của Nongshim",
+      "text": {
+        "ko": "안성탕면",
+        "vi": "Mì Anseongtangmyeon / Mì nước Anseong",
+        "en": "Anseongtangmyeon"
+      }
+    },
+    {
+      "id": 1000120,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "món Hàn",
+        "mì"
+      ],
+      "note": "",
+      "text": {
+        "ko": "너구리",
+        "vi": "Mì hải sản cay",
+        "en": "Neoguri"
+      }
+    },
+    {
+      "id": 1000121,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "món Hàn",
+        "mì"
+      ],
+      "note": "là dòng mì trộn cay nổi tiếng của Samyang",
+      "text": {
+        "ko": "불닭볶음면",
+        "vi": "Mì gà cay",
+        "en": "Buldak"
+      }
+    },
+    {
+      "id": 1000122,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "món Hàn",
+        "mì"
+      ],
+      "note": "là dòng mì tương đen (jjajangmyeon) ăn liền rất nổi tiếng của Nongshim",
+      "text": {
+        "ko": "짜파게티",
+        "vi": "Mì tương đen",
+        "en": "Chapagetti"
+      }
+    },
+    {
+      "id": 1000123,
+      "mine": true,
+      "cat": "Hỏi xoáy đáp xoay",
+      "tag": "Hỏi xoáy đáp xoay",
+      "tags": [
+        "món Hàn",
+        "mì"
+      ],
+      "note": "là thương hiệu mì ăn liền rất nổi tiếng của Ottogi",
+      "text": {
+        "ko": "진라면",
+        "vi": "Mì Jin",
+        "en": "Jin Ramyun"
+      }
+    },
+    {
+      "id": 1000124,
+      "mine": true,
+      "cat": "Common",
+      "tag": "Thông dụng",
+      "tags": [
+        "giao tiếp"
+      ],
+      "note": "tự nhiên, đúng sắc thái chê/cà khịa nhẹ trong chat game/party",
+      "text": {
+        "ko": "쟤 너무 예민함 ㅋㅋ",
+        "vi": "Nhạy cảm z :)))",
+        "en": "\"They're way too sensitive lol\" / \"So touchy lol\""
+      }
+    },
+    {
+      "id": 1000125,
+      "mine": true,
+      "cat": "Raid",
+      "tag": "Raid / Party",
+      "tags": [
+        "giao tiếp",
+        "raid / party",
+        "thử lại"
+      ],
+      "note": "",
+      "text": {
+        "ko": "ㄹㄹ",
+        "vi": "Làm lại",
+        "en": "Reset"
+      }
+    },
+    {
+      "id": 1000126,
+      "mine": true,
+      "cat": "Raid",
+      "tag": "Raid / Party",
+      "tags": [
+        "giao tiếp",
+        "raid / party"
+      ],
+      "note": "",
+      "text": {
+        "ko": "네 제가 할게요",
+        "vi": "\"Vâng, để tôi làm\" / \"Vâng, để em làm\"",
+        "en": "\"Yes, I'll do it\" / \"Sure, I'll handle it\""
+      }
+    },
+    {
+      "id": 1000127,
+      "mine": true,
+      "cat": "Misc",
+      "tag": "Khác",
+      "tags": [
+        "nhân vật"
+      ],
+      "note": "",
+      "text": {
+        "ko": "본케",
+        "vi": "Char chính",
+        "en": "Main character"
+      }
+    },
+    {
+      "id": 1000128,
+      "mine": true,
+      "cat": "Common",
+      "tag": "Thông dụng",
+      "tags": [
+        "giao tiếp"
+      ],
+      "note": "",
+      "text": {
+        "ko": "ㅇㅈ",
+        "vi": "Công nhận / Chuẩn luôn / Đồng tình",
+        "en": "Agreed / Fair enough / True"
+      }
+    },
+    {
+      "id": 1000129,
+      "mine": true,
+      "cat": "Chui",
+      "tag": "Chửi",
+      "tags": [
+        "giao tiếp",
+        "chửi"
+      ],
+      "note": "",
+      "text": {
+        "ko": "이 팀 딜로 이 보스 깰 수 있다고 봄? ㅋㅋ",
+        "vi": "dame như này mà pass kiểu j? lol"
+      }
+    },
+    {
+      "id": 1000130,
+      "mine": true,
+      "cat": "Misc",
+      "tag": "Khác",
+      "tags": [
+        "giao tiếp",
+        "raid"
+      ],
+      "note": "xin party",
+      "text": {
+        "ko": "본캐로 많이 돌았고 부캐 방금 투력 올려서 타이틀만 없어요",
+        "vi": "Mình đi acc chính nhiều rồi, acc phụ này vừa nâng lực chiến nên chỉ thiếu mỗi title thôi"
       }
     }
   ]
